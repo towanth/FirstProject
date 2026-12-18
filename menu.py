@@ -6,10 +6,7 @@ class Menu:
         self.controls = controls
 
     def clear_screen(self):
-        if os.name == 'nt':
             os.system('cls')
-        else:
-            os.system('clear')
 
     def show_menu(self):
         self.clear_screen()
